@@ -23,7 +23,7 @@ public class AuthController {
     public ResponseEntity<Map<String, String>> registerUser(@RequestBody UsersEntity user) {
         authService.registerUser(user);
         return ResponseEntity.status(HttpStatus.CREATED)
-                .body(Map.of("message", "User registered successfully"));
+                .body(Map.of("message", "User registered successfully!"));
     }
 
     @PostMapping("/login")
